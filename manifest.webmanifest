@@ -1,0 +1,10 @@
+{
+  "name": "ChatX AI",
+  "short_name": "ChatX AI",
+  "description": "Your AI companion",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10111b",
+  "theme_color": "#10111b",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

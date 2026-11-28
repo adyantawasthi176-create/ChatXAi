@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10111b">
+  <meta name="description" content="ChatX AI — ask anything, explore everything.">
+  <title>ChatX AI</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">✳</div><span>ChatX <b>AI</b></span></div>
+      <button class="new-chat" id="newChat"><span>＋</span> New chat</button>
+      <div class="side-label">RECENT</div>
+      <div class="history" id="history"></div>
+      <div class="sidebar-bottom">
+        <button class="side-action" id="themeToggle">◐ <span>Toggle appearance</span></button>
+        <div class="profile"><div class="avatar">X</div><div><b>ChatX AI</b><small>Your AI companion</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="mobile-brand">✳ ChatX <b>AI</b></div>
+        <div class="model-pill"><span class="status-dot"></span> Gemini AI <span class="chevron">⌄</span></div>
+        <button class="icon-btn" id="installBtn" hidden aria-label="Install ChatX AI">⇩</button>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✳</div>
+          <p class="eyebrow">YOUR AI ASSISTANT</p>
+          <h1>What's on your <span>mind?</span></h1>
+          <p class="welcome-sub">Ask a question, explore an idea, or get help with something you're working on.</p>
+          <div class="suggestions">
+            <button class="suggestion"><span>✧</span><b>Explain a concept</b><small>Make something difficult easy to understand</small></button>
+            <button class="suggestion"><span>⌘</span><b>Write something</b><small>Draft, improve, or brainstorm ideas</small></button>
+            <button class="suggestion"><span>⌁</span><b>Code with me</b><small>Understand code or solve a bug</small></button>
+            <button class="suggestion"><span>◈</span><b>Plan my day</b><small>Turn your goals into an action plan</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="Message ChatX AI..." aria-label="Message ChatX AI"></textarea>
+          <div class="composer-bottom">
+            <span class="disclaimer">AI can make mistakes. Check important information.</span>
+            <button class="send-btn" id="sendBtn" type="submit" aria-label="Send message">↑</button>
+          </div>
+        </form>
+        <div class="footer-note">Powered by Gemini · Made with <span>♥</span> by ChatX</div>
+      </footer>
+    </main>
+  </div>
+  <div class="mobile-overlay" id="overlay"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
